@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GYUFITTER 규피터 | 골프채 그립·슬리브 교체 &amp; 피팅 접수</title>
+<meta name="description" content="부산진구·서면 기반 골프채 그립·슬리브 교체 &amp; 샤프트 피팅 공방 GYUFITTER(규피터). 작업 종류와 수량을 고르면 예상 공임을 바로 확인하고, 접수 내용을 복사해 문의하실 수 있습니다.">
+<meta name="theme-color" content="#133124">
+<meta property="og:title" content="GYUFITTER 규피터 | 골프채 그립·슬리브 교체 &amp; 피팅">
+<meta property="og:description" content="부산진구·서면 골프채 그립·슬리브 교체 &amp; 샤프트 피팅. 예상 공임 확인 후 접수 내용을 복사해 문의하세요.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23133124'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23C9A45C' text-anchor='middle'%3EGF%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --green:#133124;
+    --green-soft:#1D4634;
+    --cream:#F6F4EE;
+    --card:#FCFBF7;
+    --gold:#C9A45C;
+    --gold-soft:#E4D3AE;
+    --ink:#1B2A22;
+    --muted:#5E6B62;
+    --line:#DED8C9;
+    --line-strong:#C9C2B0;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(19,49,36,.04), 0 8px 24px rgba(19,49,36,.05);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding-bottom:48px}
+
+  /* ---------- header ---------- */
+  .site-header{
+    background:var(--green);
+    color:var(--cream);
+    padding:30px 20px 26px;
+    border-bottom:3px solid var(--gold);
+    text-align:center;
+  }
+  .brand-en{
+    margin:0;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(26px,7vw,34px);
+    font-weight:700;
+    letter-spacing:.16em;
+    color:var(--cream);
+    line-height:1.15;
+    text-indent:.16em;
+  }
+  .brand-ko{
+    margin:6px 0 0;
+    font-size:13px;
+    font-weight:500;
+    letter-spacing:.4em;
+    text-indent:.4em;
+    color:var(--gold);
+  }
+  .tagline{
+    margin:18px auto 0;
+    max-width:26em;
+    font-size:14px;
+    line-height:1.7;
+    color:#E8E2D4;
+  }
+  .area{
+    display:inline-block;
+    margin:14px 0 0;
+    padding:4px 12px;
+    border:1px solid rgba(201,164,92,.55);
+    border-radius:999px;
+    font-size:12px;
+    letter-spacing:.08em;
+    color:var(--gold-soft);
+  }
+  .ig{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    margin:14px 0 0;
+    padding:7px 14px;
+    border:1px solid rgba(201,164,92,.55);
+    border-radius:999px;
+    color:var(--gold-soft);
+    font-size:12.5px;
+    font-weight:600;
+    letter-spacing:.02em;
+    text-decoration:none;
+  }
+  .ig svg{width:15px;height:15px;display:block;flex:0 0 auto}
+  .ig:hover,.ig:active{background:rgba(201,164,92,.16);border-color:var(--gold)}
+  .ig:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* ---------- layout ---------- */
+  main{padding:22px 16px 0}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:20px 18px;
+    margin:0 0 14px;
+  }
+  .step{padding:0;border:0;background:none;box-shadow:none;margin:0 0 14px}
+  .step-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:18px;
+  }
+  .step-head{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:0 0 14px;
+  }
+  .step-no{
+    flex:0 0 auto;
+    width:24px;height:24px;
+    display:grid;place-items:center;
+    border-radius:50%;
+    border:1px solid var(--gold);
+    color:#8A6E33;
+    font-size:12px;
+    font-weight:700;
+    line-height:1;
+  }
+  .step-title{
+    margin:0;
+    font-size:15px;
+    font-weight:700;
+    color:var(--green);
+    letter-spacing:-0.01em;
+  }
+  .step-sub{margin:0;font-size:12px;color:var(--muted);font-weight:400}
+  .sub-label{
+    display:block;
+    margin:0 0 6px;
+    font-size:12.5px;
+    font-weight:700;
+    color:#3D4A42;
+  }
+  legend{padding:0}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+
+  /* ---------- intro ---------- */
+  .intro h2{
+    margin:0 0 8px;
+    font-size:16px;
+    color:var(--green);
+  }
+  .intro p{margin:0;font-size:14px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+  .chips li{
+    padding:6px 12px;
+    border-radius:999px;
+    background:#EDF0E9;
+    color:#26402F;
+    font-size:12.5px;
+    font-weight:600;
+  }
+
+  /* ---------- segmented buttons ---------- */
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .seg label{
+    position:relative;
+    display:grid;
+    place-items:center;
+    min-height:46px;
+    padding:8px 6px;
+    border:1px solid var(--line-strong);
+    border-radius:11px;
+    background:#fff;
+    color:#3D4A42;
+    font-size:13.5px;
+    font-weight:600;
+    text-align:center;
+    cursor:pointer;
+    transition:background .15s,border-color .15s,color .15s;
+  }
+  .seg input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+  .seg label.is-active span{color:var(--cream)}
+  .seg label.is-active,
+  .seg label:has(input:checked){
+    background:var(--green);
+    border-color:var(--green);
+    color:var(--cream);
+    box-shadow:inset 0 0 0 1px rgba(201,164,92,.75);
+  }
+  .seg input:focus-visible + span{outline:2px solid var(--gold);outline-offset:4px;border-radius:6px}
+
+  /* ---------- quantity ---------- */
+  .presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
+  .preset{
+    padding:8px 12px;
+    border:1px solid var(--line-strong);
+    border-radius:999px;
+    background:#fff;
+    color:#3D4A42;
+    font-family:inherit;
+    font-size:12.5px;
+    font-weight:600;
+    cursor:pointer;
+  }
+  .preset[aria-pressed="true"]{
+    background:#EDF0E9;
+    border-color:var(--green);
+    color:var(--green);
+  }
+  .stepper{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:10px 12px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:#fff;
+  }
+  .stepper button{
+    width:44px;height:44px;
+    flex:0 0 auto;
+    border:1px solid var(--line-strong);
+    border-radius:10px;
+    background:var(--cream);
+    color:var(--green);
+    font-size:22px;
+    font-weight:600;
+    line-height:1;
+    cursor:pointer;
+  }
+  .stepper button:disabled{opacity:.35;cursor:not-allowed}
+  .stepper button:active{background:#EDE8DA}
+  .stepper .qty{display:flex;align-items:baseline;gap:4px}
+  .stepper .qty output{
+    font-family:Georgia,serif;
+    font-size:30px;
+    font-weight:700;
+    color:var(--green);
+    font-variant-numeric:tabular-nums;
+    line-height:1;
+  }
+  .stepper .qty small{font-size:13px;color:var(--muted);font-weight:600}
+  .stepper-note{margin:8px 2px 0;font-size:12px;color:var(--muted)}
+
+  /* ---------- radio cards ---------- */
+  .opt-grid{display:grid;gap:8px}
+  .opt-grid.two{grid-template-columns:repeat(2,1fr)}
+  .opt{
+    position:relative;
+    display:block;
+    padding:12px 12px 12px 36px;
+    border:1px solid var(--line-strong);
+    border-radius:11px;
+    background:#fff;
+    cursor:pointer;
+    transition:border-color .15s,background .15s;
+  }
+  .opt input{
+    position:absolute;
+    left:12px;top:14px;
+    width:16px;height:16px;
+    margin:0;
+    accent-color:var(--green);
+  }
+  .opt b{display:block;font-size:13.5px;font-weight:700;color:#2C3D33}
+  .opt em{display:block;margin-top:2px;font-size:12px;font-style:normal;color:var(--muted);line-height:1.45}
+  .opt.is-active,
+  .opt:has(input:checked){background:#F0F3EC;border-color:var(--green)}
+  .opt:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+
+  /* ---------- inputs ---------- */
+  .field{margin:0 0 14px}
+  .field:last-child{margin-bottom:0}
+  .field label{
+    display:block;
+    margin:0 0 6px;
+    font-size:12.5px;
+    font-weight:700;
+    color:#3D4A42;
+    letter-spacing:0;
+  }
+  .field label .req{color:#9A6B2F;font-weight:700}
+  .field input[type="text"],
+  .field textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid var(--line-strong);
+    border-radius:11px;
+    background:#fff;
+    color:var(--ink);
+    font-family:inherit;
+    font-size:16px;
+    line-height:1.5;
+  }
+  .field textarea{min-height:84px;resize:vertical}
+  .field input::placeholder,
+  .field textarea::placeholder{color:#A2AAA2}
+  .field input:focus,
+  .field textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+  .field .err{
+    display:none;
+    margin:6px 0 0;
+    font-size:12px;
+    color:#A6432F;
+    font-weight:600;
+  }
+  .field.invalid .err{display:block}
+  .field.invalid input{border-color:#C98A79}
+
+  /* ---------- estimate ---------- */
+  .estimate{
+    background:var(--green);
+    border:1px solid var(--green);
+    color:var(--cream);
+  }
+  .estimate .label{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    margin:0 0 10px;
+    font-size:12.5px;
+    letter-spacing:.06em;
+    color:var(--gold-soft);
+    font-weight:600;
+  }
+  .estimate .total{
+    display:flex;
+    align-items:baseline;
+    gap:6px;
+    font-family:Georgia,serif;
+    font-size:clamp(30px,9vw,38px);
+    font-weight:700;
+    color:var(--gold);
+    line-height:1.1;
+    font-variant-numeric:tabular-nums;
+  }
+  .estimate .total.is-consult{font-family:inherit;font-size:20px;letter-spacing:-0.01em}
+  .estimate .breakdown{
+    margin:10px 0 0;
+    padding:10px 0 0;
+    border-top:1px solid rgba(246,244,238,.16);
+    font-size:13px;
+    color:#E4DFD2;
+    min-height:1.2em;
+  }
+  .estimate ul.notes{
+    margin:12px 0 0;
+    padding:0 0 0 2px;
+    list-style:none;
+    font-size:12px;
+    color:#C4CFC5;
+    line-height:1.65;
+  }
+  .estimate ul.notes li{position:relative;padding-left:10px}
+  .estimate ul.notes li::before{
+    content:"·";
+    position:absolute;left:0;top:0;
+    color:var(--gold);
+  }
+
+  /* ---------- action ---------- */
+  .action{margin:0 0 14px}
+  .primary{
+    display:block;
+    width:100%;
+    padding:17px 16px;
+    border:1px solid var(--green);
+    border-radius:13px;
+    background:var(--green);
+    color:var(--gold);
+    font-family:inherit;
+    font-size:16px;
+    font-weight:700;
+    letter-spacing:.02em;
+    cursor:pointer;
+    box-shadow:0 6px 18px rgba(19,49,36,.16);
+  }
+  .primary:active{transform:translateY(1px)}
+  .primary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .hint{
+    margin:10px 2px 0;
+    font-size:12.5px;
+    color:var(--muted);
+    line-height:1.6;
+    text-align:center;
+  }
+
+  /* ---------- result ---------- */
+  .result{margin:0 0 14px}
+  .result[hidden]{display:none}
+  .result .step-title{margin-bottom:4px}
+  .result p.lead{margin:0 0 12px;font-size:12.5px;color:var(--muted)}
+  #summary{
+    width:100%;
+    min-height:250px;
+    padding:14px;
+    border:1px solid var(--line-strong);
+    border-radius:12px;
+    background:#fff;
+    color:var(--ink);
+    font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,"Apple SD Gothic Neo",monospace;
+    font-size:13px;
+    line-height:1.7;
+    resize:vertical;
+    white-space:pre-wrap;
+  }
+  #summary:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .dm{
+    display:block;
+    margin:12px 0 0;
+    padding:16px;
+    border:1px solid var(--gold);
+    border-radius:12px;
+    background:var(--gold);
+    color:var(--green);
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:.01em;
+    text-align:center;
+    text-decoration:none;
+  }
+  .dm:hover,.dm:active{background:#D3B173}
+  .dm:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+  .dm-hint{margin:8px 0 0;font-size:12px;color:var(--muted);text-align:center}
+  .result-actions{display:grid;grid-template-columns:1fr;gap:8px;margin:14px 0 0}
+  .secondary{
+    display:block;
+    width:100%;
+    padding:13px 16px;
+    border:1px solid var(--green);
+    border-radius:11px;
+    background:transparent;
+    color:var(--green);
+    font-family:inherit;
+    font-size:14px;
+    font-weight:700;
+    cursor:pointer;
+  }
+  .copy-state{
+    margin:10px 0 0;
+    min-height:1.4em;
+    font-size:12.5px;
+    font-weight:600;
+    color:#2F6B4A;
+    text-align:center;
+  }
+  .copy-state.is-error{color:#A6432F}
+
+  /* ---------- footer ---------- */
+  footer{
+    margin:26px 16px 0;
+    padding:18px 2px 0;
+    border-top:1px solid var(--line);
+    font-size:11.5px;
+    color:#7A857C;
+    line-height:1.7;
+  }
+  footer strong{color:var(--green);letter-spacing:.06em;font-weight:700}
+  footer p{margin:0 0 4px}
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;
+    padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+
+  @media (min-width:640px){
+    main{padding:26px 24px 0}
+    .site-header{padding:40px 24px 34px}
+    .card,.step-card{padding:24px 22px}
+    .seg{grid-template-columns:repeat(3,1fr)}
+    .result-actions{grid-template-columns:1fr 1fr}
+    footer{margin:30px 24px 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <p class="brand-en">GYUFITTER</p>
+    <h1 class="brand-ko">규피터</h1>
+    <p class="tagline">골프채 그립·슬리브 교체부터 샤프트 피팅 상담까지<br>클럽을 손에 맞게, 다시 편하게.</p>
+    <p class="area">부산진구 · 서면</p>
+    <a class="ig" href="https://instagram.com/gyufitter" target="_blank" rel="noopener noreferrer" aria-label="인스타그램 @gyufitter (새 창)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+        <circle cx="12" cy="12" r="4"></circle>
+        <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"></circle>
+      </svg>
+      <span>@gyufitter</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="card intro" aria-labelledby="intro-title">
+      <h2 id="intro-title">접수 &amp; 예상 공임 안내</h2>
+      <p>아래에서 작업 종류와 수량을 고르시면 예상 공임이 바로 계산됩니다. 마지막에 접수 내용을 복사해 인스타 DM · 당근 채팅 · 문자로 보내주시면 확인 후 최종 견적과 일정을 안내드립니다.</p>
+      <ul class="chips">
+        <li>그립 교체</li>
+        <li>슬리브 교체</li>
+        <li>샤프트·피팅 상담</li>
+      </ul>
+    </section>
+
+    <form id="intake" novalidate>
+
+      <!-- 1. 작업 종류 -->
+      <fieldset class="step">
+        <legend class="sr-only">작업 종류</legend>
+        <div class="step-card">
+          <div class="step-head">
+            <span class="step-no" aria-hidden="true">1</span>
+            <p class="step-title">작업 종류</p>
+          </div>
+          <div class="seg" role="radiogroup" aria-label="작업 종류">
+            <label>
+              <input type="radio" name="job" value="grip" checked>
+              <span>그립 교체</span>
+            </label>
+            <label>
+              <input type="radio" name="job" value="sleeve">
+              <span>슬리브 교체</span>
+            </label>
+            <label>
+              <input type="radio" name="job" value="consult">
+              <span>샤프트·피팅</span>
+            </label>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- 2. 클럽 구성 & 수량 -->
+      <fieldset class="step">
+        <legend class="sr-only">클럽 구성과 수량</legend>
+        <div class="step-card">
+          <div class="step-head">
+            <span class="step-no" aria-hidden="true">2</span>
+            <p class="step-title">클럽 구성 &amp; 수량</p>
+          </div>
+
+          <ul class="presets" aria-label="클럽 구성 빠른 선택">
+            <li><button type="button" class="preset" data-qty="1" aria-pressed="false">드라이버 1자루</button></li>
+            <li><button type="button" class="preset" data-qty="3" aria-pressed="false">우드·유틸 3자루</button></li>
+            <li><button type="button" class="preset" data-qty="7" aria-pressed="true">아이언 7자루</button></li>
+            <li><button type="button" class="preset" data-qty="14" aria-pressed="false">풀 세트 14자루</button></li>
+          </ul>
+
+          <div class="stepper">
+            <button type="button" id="minus" aria-label="수량 줄이기">−</button>
+            <div class="qty">
+              <output id="qtyOut" for="minus plus" aria-live="polite">7</output>
+              <small>자루</small>
+            </div>
+            <button type="button" id="plus" aria-label="수량 늘리기">+</button>
+          </div>
+          <p class="stepper-note">한 번에 1~14자루까지 접수할 수 있습니다. 그 이상은 문의로 알려주세요.</p>
+        </div>
+      </fieldset>
+
+      <!-- 3. 준비 여부 & 진행 방식 -->
+      <fieldset class="step">
+        <legend class="sr-only">부품 준비와 진행 방식</legend>
+        <div class="step-card">
+          <div class="step-head">
+            <span class="step-no" aria-hidden="true">3</span>
+            <p class="step-title">부품 준비 &amp; 진행 방식</p>
+          </div>
+
+          <div class="field">
+            <span class="sub-label">그립·부품 준비</span>
+            <div class="opt-grid two" role="radiogroup" aria-label="그립·부품 준비">
+              <label class="opt">
+                <input type="radio" name="parts" value="own" checked>
+                <b>고객 직접 지참</b>
+                <em>원하시는 그립을 가져오시면 공임만 안내합니다.</em>
+              </label>
+              <label class="opt">
+                <input type="radio" name="parts" value="shop">
+                <b>공방 보유·추천</b>
+                <em>모델·두께를 상담해 맞는 그립을 추천해 드립니다.</em>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="sub-label">진행 방식</span>
+            <div class="opt-grid" role="radiogroup" aria-label="진행 방식">
+              <label class="opt">
+                <input type="radio" name="method" value="visit" checked>
+                <b>부산진구·서면 방문</b>
+                <em>공방에서 직접 맡기고 받으시는 방식</em>
+              </label>
+              <label class="opt">
+                <input type="radio" name="method" value="pickup">
+                <b>픽업</b>
+                <em>가까운 지역은 수거·전달 일정을 조율합니다.</em>
+              </label>
+              <label class="opt">
+                <input type="radio" name="method" value="parcel">
+                <b>택배 왕복</b>
+                <em>보내주시면 작업 후 다시 보내드립니다. 택배비 별도.</em>
+              </label>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- 4. 접수 정보 -->
+      <fieldset class="step">
+        <legend class="sr-only">접수 정보</legend>
+        <div class="step-card">
+          <div class="step-head">
+            <span class="step-no" aria-hidden="true">4</span>
+            <p class="step-title">접수 정보</p>
+          </div>
+
+          <div class="field" id="fieldName">
+            <label for="name">고객명 (또는 닉네임) <span class="req">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="nickname" placeholder="예: 홍길동, 라운더K" maxlength="30">
+            <p class="err">고객명(또는 닉네임)을 입력해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label for="model">클럽 / 그립 모델</label>
+            <input type="text" id="model" name="model" placeholder="예: 캘러웨이 아이언 / 골프프라이드 MCC" maxlength="80">
+          </div>
+
+          <div class="field">
+            <label for="when">희망 일정</label>
+            <input type="text" id="when" name="when" placeholder="예: 12월 20일(토) 오후, 다음 주 평일" maxlength="60">
+          </div>
+
+          <div class="field">
+            <label for="memo">특이사항</label>
+            <textarea id="memo" name="memo" placeholder="예: 아이언 5~P, 그립 두께는 스탠다드, 샤프트에 녹이 조금 있음" maxlength="500"></textarea>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- 5. 예상 공임 -->
+      <section class="card estimate" aria-labelledby="est-title">
+        <h2 class="label" id="est-title">
+          <span>예상 공임 (참고 기준)</span>
+          <span id="estJob">그립 교체</span>
+        </h2>
+        <p class="total" id="estTotal">35,000원</p>
+        <p class="breakdown" id="estBreakdown">그립 교체 공임 5,000원 × 7자루</p>
+        <ul class="notes">
+          <li>그립·슬리브 등 부품 비용은 별도입니다. 직접 지참하시면 공임만 발생합니다.</li>
+          <li>샤프트·피팅 상담은 클럽 상태를 확인한 뒤 견적을 안내드립니다.</li>
+          <li>택배 왕복 이용 시 택배비가 별도로 발생합니다.</li>
+          <li>작업 소요는 보통 당일 ~ 1일 내외이며, 수량에 따라 달라질 수 있습니다.</li>
+          <li>표시 금액은 참고 기준으로, 실제 견적은 클럽 상태 확인 후 확정됩니다.</li>
+        </ul>
+      </section>
+
+      <!-- 6. 복사 -->
+      <div class="action">
+        <button type="button" class="primary" id="copyBtn">접수 내용 정리 &amp; 복사하기</button>
+        <p class="hint">복사한 내용을 인스타 DM · 당근 채팅 · 문자로 바로 보내주시면 확인 후 안내해 드립니다.</p>
+        <p class="hint">인스타그램 <a href="https://instagram.com/gyufitter" target="_blank" rel="noopener noreferrer" style="color:#2F5B43;font-weight:700;text-decoration:underline;text-underline-offset:2px;">@gyufitter</a></p>
+      </div>
+    </form>
+
+    <section class="card result" id="result" hidden aria-labelledby="result-title">
+      <div class="step-head">
+        <span class="step-no" aria-hidden="true">✓</span>
+        <h2 class="step-title" id="result-title">정리된 접수 내용</h2>
+      </div>
+      <p class="lead">아래 내용을 그대로 복사해 문의해 주세요. 필요하면 직접 고쳐서 보내셔도 됩니다.</p>
+      <label class="sr-only" for="summary">정리된 접수 내용</label>
+      <textarea id="summary" readonly spellcheck="false"></textarea>
+      <p class="copy-state" id="copyState" role="status" aria-live="polite"></p>
+      <a class="dm" id="dmBtn" href="https://ig.me/m/gyufitter" target="_blank" rel="noopener noreferrer">
+        인스타 DM(@gyufitter)으로 바로 보내기
+      </a>
+      <p class="dm-hint">복사한 내용을 열린 DM 창에 붙여넣고 보내주세요. 당근 채팅 · 문자로 보내셔도 됩니다.</p>
+      <div class="result-actions">
+        <button type="button" class="secondary" id="copyAgain">다시 복사하기</button>
+        <button type="button" class="secondary" id="resetBtn">새로 작성</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>GYUFITTER</strong> · 규피터 — 부산진구·서면 골프채 그립·슬리브 교체 &amp; 피팅</p>
+    <p>인스타그램 <a href="https://instagram.com/gyufitter" target="_blank" rel="noopener noreferrer" style="color:#2F5B43;font-weight:700;text-decoration:none;">@gyufitter</a> · DM으로 접수 내용을 보내주세요.</p>
+    <p>이 페이지의 예상 공임은 참고 기준이며, 클럽 상태와 부품에 따라 최종 견적이 달라질 수 있습니다.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  // ---- 기준 공임 (여기만 고치면 페이지 전체 금액이 바뀝니다) ----
+  var PRICE = {
+    grip: 5000,    // 그립 교체: 자루당
+    sleeve: 25000  // 슬리브 교체: 건당
+  };
+  var MIN_QTY = 1;
+  var MAX_QTY = 14;
+
+  var JOB_LABEL = {
+    grip: "그립 교체",
+    sleeve: "슬리브 교체",
+    consult: "샤프트·피팅 상담"
+  };
+  var PARTS_LABEL = { own: "고객 직접 지참", shop: "공방 보유·추천" };
+  var METHOD_LABEL = {
+    visit: "부산진구·서면 방문",
+    pickup: "픽업",
+    parcel: "택배 왕복"
+  };
+
+  var form = document.getElementById("intake");
+  var qtyOut = document.getElementById("qtyOut");
+  var minusBtn = document.getElementById("minus");
+  var plusBtn = document.getElementById("plus");
+  var estJob = document.getElementById("estJob");
+  var estTotal = document.getElementById("estTotal");
+  var estBreakdown = document.getElementById("estBreakdown");
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset"));
+  var nameInput = document.getElementById("name");
+  var fieldName = document.getElementById("fieldName");
+  var modelInput = document.getElementById("model");
+  var whenInput = document.getElementById("when");
+  var memoInput = document.getElementById("memo");
+  var copyBtn = document.getElementById("copyBtn");
+  var copyAgainBtn = document.getElementById("copyAgain");
+  var resetBtn = document.getElementById("resetBtn");
+  var resultBox = document.getElementById("result");
+  var summaryEl = document.getElementById("summary");
+  var copyState = document.getElementById("copyState");
+
+  var qty = 7;
+
+  function money(n) {
+    return n.toLocaleString("ko-KR");
+  }
+
+  function checkedValue(name) {
+    var el = form.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : "";
+  }
+
+  function currentJob() {
+    return checkedValue("job") || "grip";
+  }
+
+  function estimate() {
+    var job = currentJob();
+    if (job === "consult") {
+      return { consult: true, total: 0, breakdown: "샤프트·피팅은 클럽 상태 확인 후 견적을 안내드립니다." };
+    }
+    var unit = PRICE[job] || 0;
+    var total = unit * qty;
+    var unitWord = job === "grip" ? "자루" : "건";
+    return {
+      consult: false,
+      unit: unit,
+      total: total,
+      breakdown: JOB_LABEL[job] + " 공임 " + money(unit) + "원 × " + qty + unitWord
+    };
+  }
+
+  function render() {
+    var est = estimate();
+    qtyOut.textContent = String(qty);
+    minusBtn.disabled = qty <= MIN_QTY;
+    plusBtn.disabled = qty >= MAX_QTY;
+
+    presets.forEach(function (btn) {
+      var q = parseInt(btn.getAttribute("data-qty"), 10);
+      btn.setAttribute("aria-pressed", q === qty ? "true" : "false");
+    });
+
+    syncChoiceStyles();
+
+    estJob.textContent = JOB_LABEL[currentJob()];
+    if (est.consult) {
+      estTotal.textContent = "상담 후 안내";
+      estTotal.classList.add("is-consult");
+    } else {
+      estTotal.textContent = money(est.total) + "원";
+      estTotal.classList.remove("is-consult");
+    }
+    estBreakdown.textContent = est.breakdown;
+  }
+
+  function setQty(next) {
+    qty = Math.min(MAX_QTY, Math.max(MIN_QTY, next));
+    render();
+  }
+
+  // 안전 장치: :has()를 지원하지 않는 예전 브라우저에서도 선택 상태가 보이게 클래스로 표시
+  function syncChoiceStyles() {
+    var labels = form.querySelectorAll(".seg label, .opt");
+    Array.prototype.forEach.call(labels, function (label) {
+      var input = label.querySelector('input[type="radio"]');
+      label.classList.toggle("is-active", !!(input && input.checked));
+    });
+  }
+
+  minusBtn.addEventListener("click", function () { setQty(qty - 1); });
+  plusBtn.addEventListener("click", function () { setQty(qty + 1); });
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      setQty(parseInt(btn.getAttribute("data-qty"), 10));
+    });
+  });
+
+  form.addEventListener("change", function (e) {
+    if (!e.target) return;
+    syncChoiceStyles();
+    if (e.target.name === "job") render();
+  });
+
+  nameInput.addEventListener("input", function () {
+    if (nameInput.value.trim()) fieldName.classList.remove("invalid");
+  });
+
+  function buildSummary() {
+    var job = currentJob();
+    var est = estimate();
+    var parts = PARTS_LABEL[checkedValue("parts")] || "-";
+    var method = METHOD_LABEL[checkedValue("method")] || "-";
+    var name = nameInput.value.trim();
+    var model = modelInput.value.trim();
+    var when = whenInput.value.trim();
+    var memo = memoInput.value.trim();
+
+    var lines = [];
+    lines.push("[GYUFITTER 규피터 접수 문의]");
+    lines.push("");
+    lines.push("· 작업 종류: " + JOB_LABEL[job]);
+    lines.push("· 클럽 수량: " + qty + "자루");
+    lines.push("· 부품 준비: " + parts);
+    lines.push("· 진행 방식: " + method);
+    lines.push("· 고객명: " + (name || "-"));
+    lines.push("· 클럽/그립 모델: " + (model || "-"));
+    lines.push("· 희망 일정: " + (when || "-"));
+    lines.push("· 특이사항: " + (memo || "-"));
+    lines.push("");
+    if (est.consult) {
+      lines.push("· 예상 공임: 상담 후 안내");
+    } else {
+      lines.push("· 예상 공임(참고): " + money(est.total) + "원 (" + est.breakdown + ")");
+    }
+    lines.push("");
+    lines.push("확인 부탁드립니다. 감사합니다.");
+    return lines.join("\n");
+  }
+
+  function setCopyState(msg, isError) {
+    copyState.textContent = msg;
+    copyState.classList.toggle("is-error", !!isError);
+  }
+
+  function fallbackCopy(text) {
+    try {
+      summaryEl.focus();
+      summaryEl.select();
+      summaryEl.setSelectionRange(0, text.length);
+      var ok = document.execCommand("copy");
+      return !!ok;
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function copyText(text, done) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () {
+        done(true);
+      }, function () {
+        done(fallbackCopy(text));
+      });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+
+  function showResult() {
+    var text = buildSummary();
+    summaryEl.value = text;
+    resultBox.hidden = false;
+    copyText(text, function (ok) {
+      if (ok) {
+        setCopyState("복사됐습니다. 인스타 DM · 당근 채팅 · 문자에 붙여넣어 보내주세요.", false);
+      } else {
+        setCopyState("자동 복사가 막혀 있습니다. 위 내용을 길게 눌러 직접 복사해 주세요.", true);
+      }
+    });
+    resultBox.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  copyBtn.addEventListener("click", function () {
+    if (!nameInput.value.trim()) {
+      fieldName.classList.add("invalid");
+      setCopyState("", false);
+      nameInput.focus();
+      nameInput.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    showResult();
+  });
+
+  copyAgainBtn.addEventListener("click", function () {
+    var text = summaryEl.value;
+    copyText(text, function (ok) {
+      if (ok) {
+        setCopyState("복사됐습니다. 인스타 DM · 당근 채팅 · 문자에 붙여넣어 보내주세요.", false);
+      } else {
+        setCopyState("자동 복사가 막혀 있습니다. 위 내용을 길게 눌러 직접 복사해 주세요.", true);
+      }
+    });
+  });
+
+  resetBtn.addEventListener("click", function () {
+    summaryEl.value = "";
+    resultBox.hidden = true;
+    setCopyState("", false);
+    form.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
