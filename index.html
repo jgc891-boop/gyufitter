@@ -684,7 +684,7 @@
         <span class="step-no" aria-hidden="true">✓</span>
         <h2 class="step-title" id="result-title">정리된 접수 내용</h2>
       </div>
-      <p class="lead">아래 내용을 그대로 복사해 문의해 주세요. 필요하면 직접 고쳐서 보내셔도 됩니다.</p>
+      <p class="lead">아래 내용을 그대로 복사해 문의해 주세요. 위에서 값을 바꾸면 이 내용도 함께 바뀝니다.</p>
       <label class="sr-only" for="summary">정리된 접수 내용</label>
       <textarea id="summary" readonly spellcheck="false"></textarea>
       <p class="copy-state" id="copyState" role="status" aria-live="polite"></p>
@@ -803,6 +803,11 @@
       estTotal.classList.remove("is-consult");
     }
     estBreakdown.textContent = est.breakdown;
+
+    // 접수 내용을 한 번 만든 뒤 값을 바꾸면 요약문도 따라 바뀝니다.
+    if (!resultBox.hidden) {
+      summaryEl.value = buildSummary();
+    }
   }
 
   function setQty(next) {
@@ -831,10 +836,17 @@
     if (!e.target) return;
     syncChoiceStyles();
     if (e.target.name === "job") render();
+    else if (!resultBox.hidden) summaryEl.value = buildSummary();
   });
 
   nameInput.addEventListener("input", function () {
     if (nameInput.value.trim()) fieldName.classList.remove("invalid");
+    if (!resultBox.hidden) summaryEl.value = buildSummary();
+  });
+  [modelInput, whenInput, memoInput].forEach(function (el) {
+    el.addEventListener("input", function () {
+      if (!resultBox.hidden) summaryEl.value = buildSummary();
+    });
   });
 
   function buildSummary() {
@@ -935,6 +947,11 @@
   });
 
   resetBtn.addEventListener("click", function () {
+    nameInput.value = "";
+    modelInput.value = "";
+    whenInput.value = "";
+    memoInput.value = "";
+    fieldName.classList.remove("invalid");
     summaryEl.value = "";
     resultBox.hidden = true;
     setCopyState("", false);
